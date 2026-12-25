@@ -1,0 +1,2 @@
+rootProject.name = "VanyaFitWaveTest"
+include ':app'
