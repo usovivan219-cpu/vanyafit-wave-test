@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.vanyafit.wavetest'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.vanyafit.wavetest"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "0.1-test"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}
